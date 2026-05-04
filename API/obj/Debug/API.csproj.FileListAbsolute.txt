@@ -1,0 +1,732 @@
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\API.dll.config
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\API.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\API.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csc.exe
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csc.exe.config
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csc.rsp
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csi.exe
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csi.exe.config
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\csi.rsp
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CodeAnalysis.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.CSharp.Core.targets
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.Managed.Core.targets
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.VisualBasic.Core.targets
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\Microsoft.Win32.Primitives.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.AppContext.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Collections.Immutable.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Console.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Diagnostics.StackTrace.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Globalization.Calendars.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.IO.Compression.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.IO.Compression.ZipFile.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.IO.FileSystem.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.IO.FileSystem.Primitives.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Net.Http.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Net.Sockets.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Reflection.Metadata.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Security.Cryptography.Encoding.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Security.Cryptography.Primitives.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Text.Encoding.CodePages.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Threading.Tasks.Extensions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.ValueTuple.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Xml.ReaderWriter.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Xml.XmlDocument.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Xml.XPath.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\System.Xml.XPath.XDocument.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\vbc.exe
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\vbc.exe.config
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\vbc.rsp
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\VBCSCompiler.exe
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\roslyn\VBCSCompiler.exe.config
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Antlr3.Runtime.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Web.Infrastructure.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Newtonsoft.Json.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Net.Http.Formatting.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Helpers.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.WebHost.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Mvc.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Optimization.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Razor.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.Deployment.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.Razor.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\WebGrease.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Newtonsoft.Json.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Net.Http.Formatting.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Helpers.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.WebHost.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Mvc.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Optimization.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Razor.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.Deployment.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.WebPages.Razor.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Antlr3.Runtime.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\obj\Debug\API.csproj.AssemblyReference.cache
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\obj\Debug\API.csproj.CoreCompileInputs.cache
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\obj\Debug\API.csproj.Up2Date
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\obj\Debug\API.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\obj\Debug\API.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\BL.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\EntityFramework.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\EntityFramework.SqlServer.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authentication.Core.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authorization.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Cors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Extensions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Features.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Core.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Routing.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.WebUtilities.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Bcl.AsyncInterfaces.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.DotNet.PlatformAbstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.DependencyInjection.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.DependencyModel.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Logging.Abstractions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.ObjectPool.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Options.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Primitives.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Net.Http.Headers.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Owin.Cors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Owin.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Newtonsoft.Json.Bson.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Owin.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Buffers.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Diagnostics.DiagnosticSource.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Memory.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Numerics.Vectors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Runtime.CompilerServices.Unsafe.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Text.Encodings.Web.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Threading.Tasks.Extensions.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.ValueTuple.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Cors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.Cors.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\DAL.dll
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\BL.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\EntityFramework.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\EntityFramework.SqlServer.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authentication.Core.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authorization.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Cors.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Extensions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Http.Features.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Core.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Routing.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.AspNetCore.WebUtilities.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Bcl.AsyncInterfaces.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.DependencyInjection.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Logging.Abstractions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.ObjectPool.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Options.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Extensions.Primitives.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Net.Http.Headers.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Owin.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Microsoft.Owin.Cors.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Newtonsoft.Json.Bson.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\Newtonsoft.Json.Bson.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Buffers.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Diagnostics.DiagnosticSource.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Memory.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Numerics.Vectors.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Runtime.CompilerServices.Unsafe.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Text.Encodings.Web.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Threading.Tasks.Extensions.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.ValueTuple.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\System.Web.Http.Cors.xml
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\DAL.pdb
+T:\Group A\Angular\שיפי זעפרני\שיעור 3\CarsShifi\API\bin\DAL.dll.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\API.dll.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\API.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\API.pdb
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csc.exe
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csc.exe.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csc.rsp
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csi.exe
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csi.exe.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\csi.rsp
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CSharp.Core.targets
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Managed.Core.targets
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.VisualBasic.Core.targets
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Win32.Primitives.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.AppContext.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Collections.Immutable.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Console.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.StackTrace.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Globalization.Calendars.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.ZipFile.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.Primitives.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Http.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Sockets.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Reflection.Metadata.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Encoding.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Primitives.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Text.Encoding.CodePages.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Threading.Tasks.Extensions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.ValueTuple.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.ReaderWriter.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XmlDocument.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.XDocument.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\vbc.rsp
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\BL.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\EntityFramework.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.DotNet.PlatformAbstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyModel.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Owin.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Web.Infrastructure.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Owin.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Buffers.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Memory.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.ValueTuple.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Cors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Helpers.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Mvc.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Optimization.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Razor.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\WebGrease.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\DAL.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\BL.pdb
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\EntityFramework.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Owin.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.pdb
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Buffers.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Memory.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.ValueTuple.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Helpers.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Mvc.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Razor.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\System.Web.Optimization.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.pdb
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\DAL.pdb
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\bin\DAL.dll.config
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\obj\Debug\API.csproj.AssemblyReference.cache
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\obj\Debug\API.csproj.CoreCompileInputs.cache
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\obj\Debug\API.csproj.Up2Date
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\obj\Debug\API.dll
+T:\Group A\Angular\הדר ג'רפי\CarsYaeliAndHadar\API\obj\Debug\API.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.dll.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.exe
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.exe.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.rsp
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.exe
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.exe.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.rsp
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Managed.Core.targets
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.AppContext.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Collections.Immutable.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Console.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Globalization.Calendars.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Http.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Sockets.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Reflection.Metadata.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.ValueTuple.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XmlDocument.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.rsp
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\BL.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.DotNet.PlatformAbstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyModel.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Web.Infrastructure.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Owin.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Buffers.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Memory.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.ValueTuple.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Cors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Helpers.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Mvc.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Optimization.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Razor.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\WebGrease.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\BL.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Buffers.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Memory.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.ValueTuple.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Helpers.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Mvc.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Razor.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Optimization.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.pdb
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.dll.config
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.AssemblyReference.cache
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.CoreCompileInputs.cache
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.Up2Date
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.dll
+D:\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.dll.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\API.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.exe
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.exe.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csc.rsp
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.exe
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.exe.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\csi.rsp
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.AppContext.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Console.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Http.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.ValueTuple.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.exe.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\vbc.rsp
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\BL.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyModel.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Owin.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Buffers.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Memory.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.ValueTuple.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Cors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Helpers.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Mvc.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Optimization.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Razor.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\WebGrease.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\BL.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\EntityFramework.SqlServer.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authentication.Core.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Cors.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Extensions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Http.Features.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Core.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.AspNetCore.WebUtilities.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Diagnostics.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.ObjectPool.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Options.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Net.Http.Headers.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.Owin.Cors.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.Bson.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Buffers.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Memory.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Net.Http.Formatting.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Numerics.Vectors.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Text.Encodings.Web.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.ValueTuple.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Helpers.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.Cors.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Http.WebHost.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Mvc.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Razor.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Deployment.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.WebPages.Razor.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Newtonsoft.Json.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\System.Web.Optimization.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Antlr3.Runtime.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.pdb
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\bin\DAL.dll.config
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.AssemblyReference.cache
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.csproj.Up2Date
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.dll
+C:\Users\user1\Documents\CarsYaeliAndHadar\CarsYaeliAndHadar\API\obj\Debug\API.pdb
